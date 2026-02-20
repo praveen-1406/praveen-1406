@@ -45,7 +45,7 @@
 ### 🧰 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,next,node,express,mongodb,mysql,postgres,redis,python,cpp,html,css,tailwind,redux,docker,git,linux,firebase,figma,graphql,postman" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,next,nodejs,npm,express,mongodb,mysql,postgres,redis,python,c,cpp,html,css,tailwind,redux,vscode,docker,git,github,linux,ubuntu,firebase,figma,graphql,postman,bash" />
 </p>
 
 ---
