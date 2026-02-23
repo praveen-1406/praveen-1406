@@ -12,7 +12,7 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently working on **[MERN Eats – Food Ordering Platform](https://github.com/praveen-1406/Food-Ordering-Platform)**
+- 🔭 Currently working on **[My Portfolio](https://github.com/praveen-1406/my-portfolio)**
 - 🌱 Learning **Next.js • Advanced TypeScript • System Design**
 - 👯 Open to collaborate on **[Real-time apps & Open Source MERN Projects](https://github.com/praveen-1406/)**
 - 🤝 Looking for guidance in **Scalable Backend & System Architecture**
