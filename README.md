@@ -8,6 +8,12 @@
   <img src="https://komarev.com/ghpvc/?username=praveen-1406&label=Profile%20views&color=0e75b6&style=flat" alt="praveen-1406" />
 </p>
 
+<p align="center">
+  <a href="https://praveen-kumar-prajapati.vercel.app" target="_blank">
+    <b>Visit My Portfolio</b>
+  </a>
+</p>
+
 ---
 
 ### 🚀 About Me
